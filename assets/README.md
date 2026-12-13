@@ -30,3 +30,8 @@ measured results shown. The SVG files are the editable source.
 The document keys in assets/profile-links use the same paper and navy palettes
 as the site. The SVGs adapt to the browser theme. Their linked alt text supplies
 the action names for readers who browse without images.
+
+The SmokeNet cover uses a stylised line on a CRT grid. It does not plot measured
+values. The duck-break illustration reuses the original profile sprite and
+animates once when opened. Build it with python3 scripts/build-duck-break.py.
+The animated asset shows a still pose when reduced motion is enabled.

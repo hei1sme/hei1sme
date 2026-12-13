@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="212" viewBox="0 0 1040 212" role="img" aria-label="SmokeNet, AJCAI 2025, an illustrated research cover">
+<defs>
+  <clipPath id="frame"><rect width="1040" height="212" rx="10"/></clipPath>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 0h30M0 0v30" stroke="#a8c2eb" stroke-width="1"/></pattern>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1040" height="212" fill="#101c37"/>
+  <path d="M507 0H1040V212H507z" fill="#214ce8"/>
+  <path d="M507 0H1040V212H507z" fill="url(#grid)" opacity=".28"/>
+  <path d="M570 159H974M581 165H975M589 173H977" stroke="#a8c2eb" opacity=".46"/>
+  <path d="M588 141l33-13 31 2 24-27 27 12 35-31 31 6 37-53 29 36 41-17 32 26 29-13" fill="none" stroke="#101c37" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M588 141l33-13 31 2 24-27 27 12 35-31 31 6 37-53 29 36 41-17 32 26 29-13" fill="none" stroke="#d7ed91" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="800" y="31" width="12" height="12" fill="#f8efdc"/>
+  <path d="M553 58V29h29m390 0h28v29M553 155v28h29m418-28v28h-28" fill="none" stroke="#f8efdc" stroke-width="2"/>
+  <text x="43" y="57" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#d7ed91">AJCAI 2025</text>
+  <text x="37" y="128" font-family="Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="-2.8" fill="#fff4dc">SmokeNet</text>
+  <text x="43" y="165" font-family="Arial,sans-serif" font-size="19" font-weight="600" fill="#a8c2eb">Next-day air quality forecasting</text>
+</g>
+</svg>

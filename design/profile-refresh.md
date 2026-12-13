@@ -108,3 +108,11 @@ The public profile examples in the Awesome and Creative README collections
 also showed how a native action can give a profile personality. This profile
 uses two document keys and a keyboard-accessible notebook disclosure. The
 notebook only lists project statuses and descriptions already on the portfolio.
+
+## Research covers and the project shelf
+
+The profile uses two publication covers with native citations, followed by
+a shelf that pairs each project image with its role, status, and links.
+Nate Moore’s illustrated rows and Tim Burgan’s chess profile show how native
+Markdown elements can support a cohesive visual and a small interaction.
+The single duck break draws on the portfolio’s own sprite and running motif.
