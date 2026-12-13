@@ -87,3 +87,16 @@ https://github.com/google/fonts/tree/main/ofl/manrope .
   before publishing. Markdown word count fell from 1,134 to 457. All five paper
   titles match the portfolio source exactly; workspace and duck source hashes
   match their public portfolio originals.
+
+## Forest Terminal refresh (December 2026)
+
+The profile uses the live portfolio’s navy, cobalt, cream and leaf palette.
+The banner combines the portfolio’s generated Forest Terminal workstation with
+the existing running-duck sprite. Both are reused from public assets in
+hei1sme/hei-portfolio. The original vector workspace remains in assets/source.
+The banner is static and the editable SVG and 2× PNG are rebuilt together.
+
+The README links to the full portfolio CVs and publication record. Evening
+Peak is now published at AJCAI 2026. Preference MORL remains under submission
+and SceneCRC-3D is a manuscript in preparation. The Git history retains the
+earlier profile, banner and research reconciliation.

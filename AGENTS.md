@@ -1,8 +1,7 @@
 # Working on hei's GitHub profile
 
 This repository supplies the profile README for `hei1sme`. Keep it aligned with
-the owner's portfolio: https://hei-portfolio.vercel.app/ . The owner selected a
-cobalt 2D workspace surrounded by tropical foliage, with the original doodle duck.
+the owner's portfolio: https://hei-portfolio.vercel.app/ . The owner selected Forest Terminal, a pixel-art tropical workspace with the original doodle duck.
 
 Read `design/profile-refresh.md` for the design/content reconciliation and asset
 provenance. The previous README is preserved at tag
@@ -25,7 +24,13 @@ provenance. The previous README is preserved at tag
 - Public assets only: never copy private papers, CV intake, the source workspace
   photograph or unconfirmed metrics from the portfolio checkout.
 - Keep the duck's generated-art provenance and the Manrope font license.
-  The workspace itself is authored SVG. `assets/source/` and the SVG banner
+  The current workspace is generated pixel art. `assets/source/` and the SVG banner
   remain editable; the PNG is used in README for predictable GitHub rendering.
 - Verify the GitHub-rendered Markdown, image links, narrow layouts, and dark/light
   presentation. No important information should exist only inside the image.
+
+## Current profile direction
+
+The December 2026 refresh follows Forest Terminal, using the current portfolio’s
+pixel-art workstation and the original running duck. Keep both published
+papers visible, with research in progress labelled by its actual status.

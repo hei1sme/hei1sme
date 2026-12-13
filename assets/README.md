@@ -2,7 +2,7 @@
 
 `profile-hero.png` is the README banner, rendered at 2× for readable GitHub scaling.
 `profile-hero.svg` is the self-contained editable composition; the original
-workspace vector, unchanged duck sprite and licensed Manrope font live in
+vector workspace, Forest Terminal raster, unchanged duck sprite and licensed Manrope font live in
 `source/`. See `../design/profile-refresh.md` for provenance and content sources.
 
 Rebuild the SVG with Python 3:
