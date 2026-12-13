@@ -22,3 +22,7 @@ outside this repository. `PROFILE_BROWSER_CHANNEL=chrome` can use an existing
 Chrome installation instead of a separately installed Playwright Chromium.
 The public profile itself needs no Node/Python runtime,
 JavaScript, external image service or scheduled workflow.
+
+The hand-authored illustrations in assets/profile-work accompany the current
+publication and project links. They are editorial illustrations, with no
+measured results shown. The SVG files are the editable source.

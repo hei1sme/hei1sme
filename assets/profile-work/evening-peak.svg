@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="280" viewBox="0 0 1040 280" role="img">
+<title>Evening Peak illustrated cover</title>
+<defs><clipPath id="frame"><rect width="1040" height="280" rx="10"/></clipPath><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="1" height="1" fill="#a8c2eb"/></pattern></defs>
+<g clip-path="url(#frame)"><rect width="1040" height="280" fill="#f8efdc"/><rect x="507" width="533" height="280" fill="#101c37"/><rect x="507" width="533" height="280" fill="url(#dots)" opacity=".35"/>
+<circle cx="849" cy="102" r="69" fill="#d7ed91"/><path d="M780 111h138m-135 9h131m-128 9h124m-119 9h114m-108 9h102" stroke="#101c37" stroke-width="3"/>
+<path d="M507 187l91-48 54 29 87-54 85 60 75-32 141 52v86H507z" fill="#214ce8"/><path d="M507 211l122-29 57 15 94-35 73 27 76-30 111 24v97H507z" fill="#16338c"/>
+<path d="M507 241h41v-27h50v14h31v-22h36v31h33v-45h49v28h32v-21h45v16h39v-27h21v-14h10v14h22v42h39v-23h34v-19h41v34h23v59H507z" fill="#101c37"/>
+<path d="M534 249h126l24-19h81l26 11h61l26-33h64l26 9h43M552 69V45h24m390 0h24v24M552 227v22h24m414-22v22h-24" fill="none" stroke="#a8c2eb" stroke-width="2" opacity=".7"/>
+<text x="43" y="65" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#152344">AJCAI 2026</text><text x="39" y="127" font-family="Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="-1.7" fill="#152344">Warning Before</text><text x="39" y="185" font-family="Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="-1.7" fill="#152344">the Evening Peak</text>
+<path d="M43 223h380v5H43z" fill="#214ce8"/><path d="M43 231h286v4H43z" fill="#a8c2eb"/><path d="M43 238h194v3H43z" fill="#bfd66f"/></g>
+</svg>
