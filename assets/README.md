@@ -26,3 +26,7 @@ JavaScript, external image service or scheduled workflow.
 The hand-authored illustrations in assets/profile-work accompany the current
 publication and project links. They are editorial illustrations, with no
 measured results shown. The SVG files are the editable source.
+
+The document keys in assets/profile-links use the same paper and navy palettes
+as the site. The SVGs adapt to the browser theme. Their linked alt text supplies
+the action names for readers who browse without images.

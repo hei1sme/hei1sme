@@ -2,9 +2,11 @@
 
 # Le Nguyen Gia Hung
 
-**AI undergraduate researcher at FPT University, Vietnam.** I build and evaluate models for computer vision and time-series forecasting, with a focus on explainable AI. I founded [SpeedyLabX](https://github.com/SpeedyLabX), an undergraduate research group.
+I’m an **AI undergraduate researcher at FPT University** in Vietnam and the founder of [SpeedyLabX](https://github.com/SpeedyLabX). I work on explainable AI, computer vision, and time-series forecasting.
 
-[Portfolio](https://hei-portfolio.vercel.app/) · [Research CV](https://hei-portfolio.vercel.app/HungLNG_Resume.pdf) · [AI/ML résumé](https://hei-portfolio.vercel.app/HungLNG_Resume_AI_ML.pdf) · [Email](mailto:heiontheway@gmail.com)
+<p><a href="https://hei-portfolio.vercel.app/HungLNG_Resume.pdf"><img width="45%" src="assets/profile-links/research-cv.svg" alt="Open research CV PDF"></a> <a href="https://hei-portfolio.vercel.app/HungLNG_Resume_AI_ML.pdf"><img width="45%" src="assets/profile-links/engineering-resume.svg" alt="Open AI/ML résumé PDF"></a></p>
+
+[Portfolio](https://hei-portfolio.vercel.app/) · [Email](mailto:heiontheway@gmail.com) · [LinkedIn](https://linkedin.com/in/le-nguyen-gia-hung/)
 
 ## Published research
 
@@ -24,7 +26,18 @@
 - **[SceneCRC-3D](https://hei-portfolio.vercel.app/projects/scenecrc-3d)** · Risk control for 3D reconstruction. First author · In preparation.
 - **[AgroTwin](https://hei-portfolio.vercel.app/projects/agrotwin)** · Crop-rotation prototype. Team lead · NASA Space Apps 2026. [Code](https://github.com/NeuraX-Lab/AgroTwin)
 
+<details>
+<summary><strong>Open the lab notebook</strong></summary>
+
+Two manuscripts under review:
+
+- **Cyanobacterial bloom forecasting.** A seven-lake study of the timing, calibration, and burden of warnings. First and corresponding author.
+- **Coverage on unseen IoT devices.** Separate devices for training, calibration, and testing. First author. [Benchmark code](https://github.com/SpeedyLabX/iot-diad-device-held-out)
+
+[Read the full research notes](https://hei-portfolio.vercel.app/#garden-publications)
+
+</details>
 
 I’m open to research internships and AI/ML engineering roles. Away from the desk, I’m usually running, taking photos, or looking for ducks.
 
-[Experience & builds](https://hei-portfolio.vercel.app/#garden-experience) · [Writing](https://hei-portfolio.vercel.app/blog) · [LinkedIn](https://linkedin.com/in/le-nguyen-gia-hung/)
+[Experience & builds](https://hei-portfolio.vercel.app/#garden-experience) · [Writing](https://hei-portfolio.vercel.app/blog)

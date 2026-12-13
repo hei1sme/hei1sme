@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="96" viewBox="0 0 288 96" role="img" aria-label="Research CV">
+<style>
+  .shadow { fill: #a8c2eb; }
+  .surface { fill: #f8efdc; stroke: #152344; }
+  .label { fill: #152344; }
+  .icon { fill: none; stroke: #214ce8; }
+  @media (prefers-color-scheme: dark) {
+    .shadow { fill: #214ce8; }
+    .surface { fill: #101c37; stroke: #627aa8; }
+    .label { fill: #fff4dc; }
+    .icon { stroke: #d7ed91; }
+  }
+</style>
+<rect class="shadow" x="6" y="9" width="278" height="83" rx="8"/>
+<rect class="surface" x="1" y="1" width="278" height="83" rx="8" stroke-width="2"/>
+<path class="icon" d="M34 22h27l12 12v36H34zm27 0v14h12M42 45h21M42 53h21M42 61h13" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="label" x="89" y="53" font-family="Arial,sans-serif" font-weight="700" font-size="27">Research CV</text>
+</svg>

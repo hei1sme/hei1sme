@@ -100,3 +100,11 @@ The README links to the full portfolio CVs and publication record. Evening
 Peak is now published at AJCAI 2026. Preference MORL remains under submission
 and SceneCRC-3D is a manuscript in preparation. The Git history retains the
 earlier profile, banner and research reconciliation.
+
+## Profile navigation and lab notebook
+
+Andrew Grant’s profile suggested adapting the artwork to GitHub’s theme.
+The public profile examples in the Awesome and Creative README collections
+also showed how a native action can give a profile personality. This profile
+uses two document keys and a keyboard-accessible notebook disclosure. The
+notebook only lists project statuses and descriptions already on the portfolio.
