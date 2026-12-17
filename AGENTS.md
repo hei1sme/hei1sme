@@ -1,7 +1,7 @@
 # Working on hei's GitHub profile
 
 This repository supplies the profile README for `hei1sme`. Keep it aligned with
-the owner's portfolio: https://hei-portfolio.vercel.app/ . The owner selected Forest Terminal, a pixel-art tropical workspace with the original doodle duck.
+the owner's portfolio: https://heiisme.me/ . The owner selected Forest Terminal, a pixel-art tropical workspace with the original doodle duck.
 
 Read `design/profile-refresh.md` for the design/content reconciliation and asset
 provenance. The previous README is preserved at tag
